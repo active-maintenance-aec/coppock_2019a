@@ -636,46 +636,46 @@ Table 2 as the maintained rewrite produces it.
 
 | Study | Outcome | Coefficient | Original | MTurk | GfK |
 |:---|:---|:---|:---|:---|:---|
-| Haider-Markel and Joslyn (2001) | Support for Concealed Carry Law | Citizens’ rights frame | 0.33 (0.08)\* | 0.21 (0.05)\* | NA |
-| Brader (2005) | Negative impact | Positive frame | -0.28 (0.13)\* | -0.22 (0.04)\* | NA |
-| NA | Support for immigration | Positive frame | 0.39 (0.14)\* | 0.26 (0.05)\* | NA |
-| Peffley and Hurwitz (2007) | Favor death penalty | African Americans | 0.42 (0.09)\* | 0.10 (0.05)\* | NA |
-| Transue (2007) | Willingness to pay tax | Other Americans | 0.18 (0.10) | -0.08 (0.10) | NA |
-| NA | Willingness to pay tax | Public schools | 0.16 (0.10) | 0.19 (0.09)\* | NA |
-| Chong and Druckman (2010) | Patriot Act Support | Con/memory based | -0.38 (0.12)\* | -0.18 (0.11) | NA |
-| NA | Patriot Act Support | Con/no processing | -0.41 (0.13)\* | -0.39 (0.11)\* | NA |
-| NA | Patriot Act Support | Con/online processing | -0.45 (0.12)\* | -0.40 (0.11)\* | NA |
-| NA | Patriot Act Support | Pro/memory based | 0.33 (0.12)\* | 0.20 (0.11) | NA |
-| NA | Patriot Act Support | Pro/no processing | 0.43 (0.12)\* | 0.32 (0.11)\* | NA |
-| NA | Patriot Act Support | Pro/online processing | 0.33 (0.12)\* | 0.27 (0.11)\* | NA |
-| NA | Patriot Act Support | Both/memory based | -0.07 (0.14) | -0.10 (0.12) | NA |
-| NA | Patriot Act Support | Both/no processing | -0.08 (0.16) | 0.01 (0.13) | NA |
-| NA | Patriot Act Support | Both/online processing | 0.01 (0.13) | -0.16 (0.13) | NA |
-| Nicholson (2012) | Support for Foreclosure Bill | In party cue | 0.18 (0.08)\* | 0.11 (0.07) | NA |
-| NA | Support for Immigration Bill | In party cue | 0.23 (0.09)\* | 0.10 (0.06) | NA |
-| McGinty, Webster and Barry (2013) | Magazines | News | 0.11 (0.04)\* | 0.01 (0.04) | NA |
-| NA | Magazines | LCM ban | 0.18 (0.06)\* | 0.12 (0.05)\* | NA |
-| NA | Magazines | Mental illness | 0.10 (0.05) | -0.01 (0.05) | NA |
-| NA | SMI danger | News | 0.09 (0.05) | 0.02 (0.04) | NA |
-| NA | SMI danger | LCM ban | -0.07 (0.06) | 0.01 (0.05) | NA |
-| NA | SMI danger | Mental illness | -0.12 (0.06)\* | -0.08 (0.05) | NA |
-| Craig and Richeson (2014) | Support for immigration | Majority minority | -0.00 (0.10) | -0.22 (0.07)\* | NA |
-| NA | Way of life | Majority minority | -0.14 (0.11) | 0.08 (0.07) | NA |
-| Johnston and Ballard (2016) | Agree on Tax Cut | Expert treatment | 0.35 (0.10)\* | 0.44 (0.04)\* | NA |
-| NA | Agree on gold standard | Expert treatment | 0.38 (0.11)\* | 0.50 (0.04)\* | NA |
-| NA | Agree on health care | Expert treatment | 0.15 (0.10) | 0.34 (0.04)\* | NA |
-| NA | Agree on immigration | Expert treatment | 0.14 (0.11) | 0.33 (0.04)\* | NA |
-| NA | Agree on trade with China | Expert treatment | 0.24 (0.10)\* | 0.42 (0.04)\* | NA |
+| Haider-Markel and Joslyn (2001) | Support for Concealed Carry Law | Citizens’ rights frame | 0.33 (0.08)\* | 0.21 (0.05)\* |  |
+| Brader (2005) | Negative impact | Positive frame | -0.28 (0.13)\* | -0.22 (0.04)\* |  |
+|  | Support for immigration | Positive frame | 0.39 (0.14)\* | 0.26 (0.05)\* |  |
+| Peffley and Hurwitz (2007) | Favor death penalty | African Americans | 0.42 (0.09)\* | 0.10 (0.05)\* |  |
+| Transue (2007) | Willingness to pay tax | Other Americans | 0.18 (0.10) | -0.08 (0.10) |  |
+|  | Willingness to pay tax | Public schools | 0.16 (0.10) | 0.19 (0.09)\* |  |
+| Chong and Druckman (2010) | Patriot Act Support | Con/memory based | -0.38 (0.12)\* | -0.18 (0.11) |  |
+|  | Patriot Act Support | Con/no processing | -0.41 (0.13)\* | -0.39 (0.11)\* |  |
+|  | Patriot Act Support | Con/online processing | -0.45 (0.12)\* | -0.40 (0.11)\* |  |
+|  | Patriot Act Support | Pro/memory based | 0.33 (0.12)\* | 0.20 (0.11) |  |
+|  | Patriot Act Support | Pro/no processing | 0.43 (0.12)\* | 0.32 (0.11)\* |  |
+|  | Patriot Act Support | Pro/online processing | 0.33 (0.12)\* | 0.27 (0.11)\* |  |
+|  | Patriot Act Support | Both/memory based | -0.07 (0.14) | -0.10 (0.12) |  |
+|  | Patriot Act Support | Both/no processing | -0.08 (0.16) | 0.01 (0.13) |  |
+|  | Patriot Act Support | Both/online processing | 0.01 (0.13) | -0.16 (0.13) |  |
+| Nicholson (2012) | Support for Foreclosure Bill | In party cue | 0.18 (0.08)\* | 0.11 (0.07) |  |
+|  | Support for Immigration Bill | In party cue | 0.23 (0.09)\* | 0.10 (0.06) |  |
+| McGinty, Webster and Barry (2013) | Magazines | News | 0.11 (0.04)\* | 0.01 (0.04) |  |
+|  | Magazines | LCM ban | 0.18 (0.06)\* | 0.12 (0.05)\* |  |
+|  | Magazines | Mental illness | 0.10 (0.05) | -0.01 (0.05) |  |
+|  | SMI danger | News | 0.09 (0.05) | 0.02 (0.04) |  |
+|  | SMI danger | LCM ban | -0.07 (0.06) | 0.01 (0.05) |  |
+|  | SMI danger | Mental illness | -0.12 (0.06)\* | -0.08 (0.05) |  |
+| Craig and Richeson (2014) | Support for immigration | Majority minority | -0.00 (0.10) | -0.22 (0.07)\* |  |
+|  | Way of life | Majority minority | -0.14 (0.11) | 0.08 (0.07) |  |
+| Johnston and Ballard (2016) | Agree on Tax Cut | Expert treatment | 0.35 (0.10)\* | 0.44 (0.04)\* |  |
+|  | Agree on gold standard | Expert treatment | 0.38 (0.11)\* | 0.50 (0.04)\* |  |
+|  | Agree on health care | Expert treatment | 0.15 (0.10) | 0.34 (0.04)\* |  |
+|  | Agree on immigration | Expert treatment | 0.14 (0.11) | 0.33 (0.04)\* |  |
+|  | Agree on trade with China | Expert treatment | 0.24 (0.10)\* | 0.42 (0.04)\* |  |
 | Hiscox (2006) | Support for free trade | Expert | 0.25 (0.06)\* | 0.28 (0.03)\* | 0.17 (0.05)\* |
-| NA | Support for free trade | Positive | -0.17 (0.08)\* | -0.08 (0.04) | -0.03 (0.07) |
-| NA | Support for free trade | Negative | -0.28 (0.08)\* | -0.32 (0.05)\* | -0.32 (0.07)\* |
-| NA | Support for free trade | Positive + negative | -0.41 (0.09)\* | -0.33 (0.05)\* | -0.23 (0.07)\* |
+|  | Support for free trade | Positive | -0.17 (0.08)\* | -0.08 (0.04) | -0.03 (0.07) |
+|  | Support for free trade | Negative | -0.28 (0.08)\* | -0.32 (0.05)\* | -0.32 (0.07)\* |
+|  | Support for free trade | Positive + negative | -0.41 (0.09)\* | -0.33 (0.05)\* | -0.23 (0.07)\* |
 | Levendusky and Malhotra (2016) | Extremity of policy views | Polarizied treatment | 0.02 (0.08) | -0.05 (0.04) | 0.05 (0.06) |
-| NA | Perceived polarization | Polarizied treatment | 0.16 (0.08)\* | 0.36 (0.05)\* | 0.47 (0.08)\* |
+|  | Perceived polarization | Polarizied treatment | 0.16 (0.08)\* | 0.36 (0.05)\* | 0.47 (0.08)\* |
 | Hopkins and Mummolo (2017) | Support for crime spending | Crime argument | 0.06 (0.05) | -0.01 (0.05) | 0.09 (0.05) |
-| NA | Support for health care spending | Health care argument | -0.03 (0.05) | -0.05 (0.04) | -0.03 (0.05) |
-| NA | Support for stimulus spending | Stimulus argument | -0.16 (0.04)\* | -0.21 (0.04)\* | -0.23 (0.04)\* |
-| NA | Support for terrorism spending | Terrorism argument | 0.25 (0.05)\* | 0.11 (0.05)\* | 0.18 (0.06)\* |
+|  | Support for health care spending | Health care argument | -0.03 (0.05) | -0.05 (0.04) | -0.03 (0.05) |
+|  | Support for stimulus spending | Stimulus argument | -0.16 (0.04)\* | -0.21 (0.04)\* | -0.23 (0.04)\* |
+|  | Support for terrorism spending | Terrorism argument | 0.25 (0.05)\* | 0.11 (0.05)\* | 0.18 (0.06)\* |
 
 Table A1 as the maintained rewrite produces it: standardized ATE
 estimates by study, outcome and sample, with HC2 standard errors in
@@ -930,7 +930,7 @@ subjects per treatment arm.
 |:-----------|:-----------------------|
 | R version  | 4.6.1                  |
 | Platform   | aarch64-apple-darwin23 |
-| Date run   | 2026-12-16             |
+| Date run   | 2026-12-17             |
 | tidyverse  | 2.0.0                  |
 | sandwich   | 3.1.1                  |
 | lmtest     | 0.9.40                 |

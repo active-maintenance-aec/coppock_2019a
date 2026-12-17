@@ -488,11 +488,13 @@ read_csv(here("maintained", "output", "table_2_ri_heterogeneity.csv"),
 read_csv(here("maintained", "output", "table_a1_ate_summary.csv"),
          show_col_types = FALSE) |>
   select(study_print, dv_name, coef_name, original_entry, mt_entry, gfk_entry) |>
+  # kable() has no na argument (the old na = "" was silently ignored), so blanks are
+  # filled here: continuation rows carry no study name and GfK ran 10 of the 40 rows.
+  mutate(across(everything(), \(x) replace_na(x, ""))) |>
   kable(
     booktabs = TRUE,
     col.names = c("Study", "Outcome", "Coefficient", "Original", "MTurk", "GfK"),
-    caption = "Table A1 as the maintained rewrite produces it: standardized ATE estimates by study, outcome and sample, with HC2 standard errors in parentheses.",
-    na = ""
+    caption = "Table A1 as the maintained rewrite produces it: standardized ATE estimates by study, outcome and sample, with HC2 standard errors in parentheses."
   ) |>
   latex_only(\(k) k |>
     kable_styling(latex_options = c("hold_position", "scale_down"), font_size = 6.5) |>
