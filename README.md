@@ -928,13 +928,13 @@ subjects per treatment arm.
 
 | Item       | Value                  |
 |:-----------|:-----------------------|
-| R version  | 4.6.2                  |
+| R version  | 4.6.1                  |
 | Platform   | aarch64-apple-darwin23 |
-| Date run   | 2026-11-12             |
+| Date run   | 2026-12-16             |
 | tidyverse  | 2.0.0                  |
-| sandwich   | 3.1.3                  |
+| sandwich   | 3.1.1                  |
 | lmtest     | 0.9.40                 |
-| estimatr   | 2.0.1                  |
+| estimatr   | 2.0.1.9000             |
 | metap      | 1.14                   |
 | knitr      | 1.52                   |
 | kableExtra | 1.4.1                  |

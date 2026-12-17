@@ -496,9 +496,10 @@ read_csv(here("maintained", "output", "table_a1_ate_summary.csv"),
   ) |>
   latex_only(\(k) k |>
     kable_styling(latex_options = c("hold_position", "scale_down"), font_size = 6.5) |>
-    column_spec(1, width = "3.5cm") |>
-    column_spec(2, width = "3.5cm") |>
-    column_spec(3, width = "3cm"))
+    column_spec(1, width = "2.6cm") |>
+    column_spec(2, width = "2.8cm") |>
+    column_spec(3, width = "2.3cm") |>
+    column_spec(4:6, width = "1.7cm"))
 ```
 
 ---
